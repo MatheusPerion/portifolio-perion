@@ -108,7 +108,7 @@ export default function About() {
                     <img
                         src="/about-image-final-v4.jpg"
                         alt="Sobre Matheus Perion"
-                        className="rounded-3xl border border-white/10 shadow-2xl w-full object-cover hover:scale-[1.02] transition-transform duration-500"
+                        className="rounded-3xl border border-white/10 shadow-2xl w-full object-cover transition-transform duration-500"
                     />
                 </div>
 
