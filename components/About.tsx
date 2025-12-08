@@ -9,7 +9,7 @@ interface TextSegment {
 
 const bioParagraphs: TextSegment[][] = [
     [
-        { text: "Sou um desenvolvedor apaixonado com experiência na construção de aplicações web escaláveis. Adoro trabalhar com tecnologias modernas como " },
+        { text: "Tenho 22 anos e sou formado em Análise e Desenvolvimento de Sistemas. Sou um desenvolvedor apaixonado com experiência na construção de aplicações web escaláveis. Adoro trabalhar com tecnologias modernas como " },
         { text: "React", highlight: true },
         { text: ", " },
         { text: "Next.js", highlight: true },
@@ -18,7 +18,7 @@ const bioParagraphs: TextSegment[][] = [
         { text: " para criar experiências de usuário incríveis." }
     ],
     [
-        { text: "Quando não estou programando, gosto de explorar novas tendências tecnológicas e contribuir para o open source. Estou sempre em busca de novos desafios que me permitam evolver profissionalmente." }
+        { text: "Quando não estou programando, gosto de explorar novas tendências tecnológicas e contribuir para o open source. Estou sempre em busca de novos desafios que me permitam evoluir profissionalmente." }
     ]
 ];
 

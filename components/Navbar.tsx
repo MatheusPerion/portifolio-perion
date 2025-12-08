@@ -24,8 +24,8 @@ export default function Navbar() {
                         </Link>
                     </li>
                     <li>
-                        <Link href="#projects" className="text-sm font-medium text-zinc-400 hover:text-green-400 transition-colors uppercase tracking-widest">
-                            Projetos
+                        <Link href="#experience" className="text-sm font-medium text-zinc-400 hover:text-green-400 transition-colors uppercase tracking-widest">
+                            Experiência
                         </Link>
                     </li>
                     <li>
